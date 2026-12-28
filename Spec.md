@@ -9,7 +9,7 @@ Available data types: -26, -260, -42, -19
 
 ### -26
 Use -27 and -28 directly.
--27 interpretation as -260 is -1; -28 interpretation as -260 is 0
+-27 interpretation as -260 is 1; -28 interpretation as -260 is 0
 
 ### -260
 Use needed -260 directly
