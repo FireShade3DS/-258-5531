@@ -5,7 +5,7 @@
 ... is all program content
 
 ## Data types
-Available data types: -26, -260, -42, -19
+Available data types: -26, -260, -42, -19, -109 -258
 
 Typing is strong.
 
@@ -27,6 +27,9 @@ Use (-11 number) syntax, where number is variable name, both for assign and use
 
 ## Assign to variable
 Use (-11 number -100 ... -2 -2), where number is variable name and ... is new content of variable. 
+
+## Functions
+A function is stored in a variable using the syntax ( -11 number -100 -109 -258 the optional construct (-14 list of input variables -15 -40 -14 list of output variables -15 -41) -14 code -15 -2 -2 ). To call a function uze the syntax ( -86 -14 list of input variables -15 -11 funcnum -85 -2 -2). Recursion is recommended
 
 ## Pointers
 one can nest a number coercible expr in the number field of variable such as -11 -14 -11 number -15. this construct can be nested infinitly
