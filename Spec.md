@@ -29,6 +29,9 @@ Use (-11 number -100 ... -2 -2), where number is variable name and ... is new co
 ## Pointers
 one can nest a number coercible expr in the number field of variable such as -11 -14 -11 number -15
 
+## Typing
+A data type's number can be put in front of a variable to explicitly define it's type, this persists between assignments and is only needed on the first one. if there is no type contract, an implementation should infer the type, falling back to token
+
 ## Comparison of -260/-26
 Use (-14, num1, (-4 or -32 or -33), num2, -15). Can be used without -14, -15 inside condition.
 
