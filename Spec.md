@@ -7,6 +7,8 @@
 ## Data types
 Available data types: -26, -260, -42, -19
 
+Typing is strong.
+
 ### -26
 Use -27 and -28 directly.
 -27 interpretation as -260 is 1; -28 interpretation as -260 is 0
