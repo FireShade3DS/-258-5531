@@ -1,2 +1,2 @@
-# -258-5531
+# -258 5531
 a programming language from Deep Space
