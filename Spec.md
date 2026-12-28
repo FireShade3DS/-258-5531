@@ -29,7 +29,7 @@ Use (-11 number) syntax, where number is variable name, both for assign and use
 Use (-11 number -100 ... -2 -2), where number is variable name and ... is new content of variable. 
 
 ## Pointers
-one can nest a number coercible expr in the number field of variable such as -11 -14 -11 number -15
+one can nest a number coercible expr in the number field of variable such as -11 -14 -11 number -15. this construct can be nested infinitly
 
 ## Typing
 A data type's number can be put in front of a variable to explicitly define it's type, this persists between assignments and is only needed on the first one. if there is no type contract, an implementation should infer the type, falling back to token
@@ -38,7 +38,10 @@ A data type's number can be put in front of a variable to explicitly define it's
 Use (-14, num1, (-4 or -32 or -33), num2, -15). Can be used without -14, -15 inside condition.
 
 ## Math operation
-Same as in TMFDS
+Same as in TMFDS, with -553100 and -452508
+
+## Boolean Operations
+Same as TMFDS
 
 ## Conditions
 Use (-37 -14 condition -15 -36 -14 action -15 -2 -2), where condition is checked for being -27, and action performs if condition is -27
