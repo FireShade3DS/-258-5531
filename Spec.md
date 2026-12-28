@@ -24,7 +24,10 @@ todo ...
 Use (-11 number) syntax, where number is variable name, both for assign and use
 
 ## Assign to variable
-Use (-11 number -4 ... -2 -2), where number is variable name and ... is new content of variable. 
+Use (-11 number -100 ... -2 -2), where number is variable name and ... is new content of variable. 
+
+## Pointers
+one can nest a number coercible expr in the number field of variable such as -11 -14 -11 number -15
 
 ## Comparison of -260/-26
 Use (-14, num1, (-4 or -32 or -33), num2, -15). Can be used without -14, -15 inside condition.
