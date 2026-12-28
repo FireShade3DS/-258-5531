@@ -41,7 +41,7 @@ A data type's number can be put in front of a variable to explicitly define it's
 Use (-14, num1, (-4 or -32 or -33), num2, -15). Can be used without -14, -15 inside condition.
 
 ## Math operation
-Same as in TMFDS, with -553100 and -452508
+Same as in TMFDS, with -553100 and -354406
 
 ## Boolean Operations
 Same as TMFDS
