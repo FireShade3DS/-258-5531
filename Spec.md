@@ -35,10 +35,10 @@ A function is stored in a variable using the syntax ( -11 number -100 -109 -258 
 one can nest a number coercible expr in the number field of variable such as -11 -14 -11 number -15. this construct can be nested infinitly
 
 ## Typing
-A data type's number can be put in front of a variable to explicitly define it's type, this persists between assignments and is only needed on the first one. if there is no type contract, an implementation should infer the type, falling back to token
+A data type's number can be put in front of a variable to explicitly define it's type, this persists between assignments and is only needed on the first one. if there is no type contract, an implementation should infer the type, falling back to token. this contract is immutable and shares the lifecycle of the variable
 
 ## Comparison of -260/-26
-Use (-14, num1, (-4 or -32 or -33), num2, -15). Can be used without -14, -15 inside condition.
+Use (-14, num1, (-4 or -32 or -33), num2, -15 -2 -2 ). Can be used without -14, -15 inside condition.
 
 ## Math operation
 Same as in TMFDS, with -553100 and -354406
@@ -48,3 +48,7 @@ Same as TMFDS
 
 ## Conditions
 Use (-37 -14 condition -15 -36 -14 action -15 -2 -2), where condition is checked for being -27, and action performs if condition is -27
+
+##
+
+Comments are written in the larger Meteorese language this is built off of and follow the format (-509 -14 ur text here -15 -2 -2)
