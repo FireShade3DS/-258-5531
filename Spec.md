@@ -20,7 +20,7 @@ Use needed -260 directly
 todo ...
 
 ### -19
-todo ...
+a list, delimited by -3 or double -2, but not interchangeable. looks like (-14 item -3 item... -15) or the same thing but -2 -2 in place of -3. if a list contains a valid sequence of tokens, such that it makes a valid program, it can be executed like a function
 
 ## Variables
 Use (-11 number) syntax, where number is variable name, both for assign and use
@@ -29,7 +29,7 @@ Use (-11 number) syntax, where number is variable name, both for assign and use
 Use (-11 number -100 ... -2 -2), where number is variable name and ... is new content of variable. 
 
 ## Functions
-A function is stored in a variable using the syntax ( -11 number -100 -109 -258 the optional construct (-14 list of input variables -15 -40 -14 list of output variables -15 -41) -14 code -15 -2 -2 ). To call a function uze the syntax ( -86 -14 list of input variables -15 -11 funcnum -85 -2 -2). Recursion is recommended
+A function is stored in a variable using the syntax ( -11 number -100 -109 -258 the optional construct (optional(-14 list of input variables  -15) optional(-40 -14 single output variable -15 -41)) -14 code -15 -2 -2 ). To call a function uze the syntax ( -86 -14 list of input variables -15 -11 funcnum -85 -2 -2) and to store a return value, assign to a variable. Recursion is recommended
 
 ## Pointers
 one can nest a number coercible expr in the number field of variable such as -11 -14 -11 number -15. this construct can be nested infinitly
